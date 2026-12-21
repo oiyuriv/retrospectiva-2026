@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retrospectiva 2026 — A Grande Premiação</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="beams" aria-hidden="true"><div class="beam b1"></div><div class="beam b2"></div></div>
+
+  <main id="stage" aria-live="polite"></main>
+
+  <div id="spot" aria-hidden="true"></div>
+  <div id="announce" aria-live="assertive"><div class="a-small"></div><div class="a-big"></div></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div id="flash" aria-hidden="true"></div>
+
+  <div id="curtain" aria-hidden="true">
+    <div class="half left"></div>
+    <div class="half right"></div>
+    <div class="plaque">
+      <div class="p-small">Esta noite</div>
+      <div class="p-title gold" id="plaque-title"></div>
+      <div class="p-hint">aperte <kbd>espaço</kbd> ou clique para abrir as cortinas</div>
+    </div>
+  </div>
+
+  <nav id="hud">
+    <button id="prev" title="Voltar (←)" aria-label="Voltar">‹</button>
+    <div id="progress"><div id="bar"></div></div>
+    <button id="next" title="Avançar (→ / espaço)" aria-label="Avançar">›</button>
+    <button id="sound" title="Som (M)" aria-label="Ligar ou desligar som">🔊</button>
+    <button id="full" title="Tela cheia (F)" aria-label="Tela cheia">⛶</button>
+  </nav>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
